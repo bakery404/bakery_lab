@@ -73,5 +73,5 @@ Zachovat recepturu v2.0 a změnit pouze rozložení pečicího času. Cílem je 
 
 Časy jsou výchozím návrhem pro další experiment, nikoliv ověřeným výsledkem.
 
-## Fiktivní stanovisko Agenta 404
+## Stanovisko Agenta 404
 > Jahodová vrstva nebyla tenká. Ostatní oddělení pouze používala nepřiměřeně vysoké měřicí přístroje.
