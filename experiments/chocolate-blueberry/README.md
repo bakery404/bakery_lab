@@ -1,5 +1,5 @@
 # EXP-001 · Proteinový čokoládovo-borůvkový koláč
-**Stav:** opakovaně pečeno, další vývoj · **Fotografie:** doplní laboratoř do `photos/`
+**Stav:** opakovaně pečeno, další vývoj
 
 ## Charakteristika
 Proteinový koláč s borůvkami, kakaem a piškotovým základem. Používá AMIX Blueberry Yogurt WHEY; **dvě odměrky odpovídají přibližně 30 g, ne 60 g**. Výchozí zařízení: Siguro AF-R550. Pozor na rozdíl mezi historickými verzemi a navrhovanými změnami.
@@ -21,9 +21,6 @@ Proteinový koláč s borůvkami, kakaem a piškotovým základem. Používá AM
 - Borůvky 75 g v těstě + 50 g navrch
 - Bez medu, oleje, mouky a arašídového másla
 - Návrh tepelného postupu: začít na 145 °C, kontrola přibližně po 25 minutách; skutečný výsledek **nedoložen**
-
-## Fotodokumentace
-Vlož reálné fotografie jako `photos/v1-*.jpg`, `photos/v2-*.jpg` atd. Záměrně zde nejsou vloženy zástupné ani generované snímky.
 
 ## Fiktivní stanovisko Agenta 404
 > Konzistence nebyla nestabilní. Jen se odmítla přizpůsobit zastaralé definici koláče. Další výzkum byl schválen před první várkou.
