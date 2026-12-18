@@ -21,5 +21,5 @@
 - **4.0:** výše uvedený reálně měřený pokus.
 - **5.0:** další odsouhlasený **návrh**: 6 PL ovesné mouky, 5 PL skyru, 2 vejce, 2 PL medu, 1 PL oleje, ½ ČL prášku, 6 ČL čerstvé šťávy, 3 ČL čerstvé kůry; výchozí plán **145 °C / 30 minut**. Výsledek pečení nedoložen.
 
-## Fiktivní stanovisko Agenta 404
+## Stanovisko Agenta 404
 > Citronová intenzita byla upravena přesně podle plánu. Archiv odmítl sdělit, ve kterém roce byl plán schválen.
