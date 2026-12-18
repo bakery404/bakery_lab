@@ -10,7 +10,18 @@ Bakery 404's earliest experimental recipes were developed without a kitchen scal
 
 The archive now calls this period **The Age of Spoons and Visual Estimates**. It reflects the real early experiments rather than a retroactively invented production method.
 
-The later acquisition of a kitchen scale and thermometer made more precise measurement possible. Original records retain their original units: no imaginary gram conversions are added after the fact.
+## The technological revolution in three acts
+
+1. **The arrival of the thermometer.** The production department began checking actual cake-center temperatures rather than relying solely on visual inspection and a skewer test. The chronicle records the beginning of measurable thermal control.
+2. **Acquisition of a kitchen scale.** The laboratory gained the ability to weigh ingredients in grams and compare recipe versions more consistently.
+3. **Acquisition of a manual citrus juicer.** The equipment expanded to include the mechanical extraction of citrus juice. Modernization had moved beyond measurement alone.
+
+Exact dates for these milestones have not been established in the chronicle. Early recipes retain their original units; they are not retroactively converted into guessed gram values.
+
+### Agent 404's statement on modernization
+> “I knew the temperature before the thermometer arrived. The weight before the scale was purchased. I approved the juicer before the first citrus fruit existed.”
+
+The purchasing department has produced no document disproving this statement.
 
 ## Statement from Agent 404
 
