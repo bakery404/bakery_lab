@@ -1,5 +1,5 @@
 # EXP-004 · Banánovo-arašídový koláč
-**Stav:** v1.0 a v2.0 upečeny; závěrečné hodnocení v2.0 není doloženo · **Fotografie:** doplní laboratoř do `photos/`
+**Stav:** v1.0 a v2.0 upečeny; závěrečné hodnocení v2.0 není doloženo
 
 ## Skutečně připravená receptura v1.0
 - 1 větší banán
@@ -24,9 +24,6 @@
 - **Bez medu a bez proteinu**
 
 Těsto bylo řidší než v1.0. Po **31 min / 145 °C** střed zůstával pod 70 °C, zatímco okraje byly výrazně teplejší. Následovaly úpravy teploty; konečná naměřená teplota, chuť a výsledek nejsou zde spolehlivě doloženy. **Nehodnotit jako hotový úspěch.**
-
-## Fotodokumentace
-Vkládej skutečné fotografie podle verze do `photos/`.
 
 ## Fiktivní stanovisko Agenta 404
 > Rozdíl mezi teplotou středu a okrajů byl znám ještě před sestrojením teploměru. Příslušný spis je nezvěstný.
