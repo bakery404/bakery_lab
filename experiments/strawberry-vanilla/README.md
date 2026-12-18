@@ -1,5 +1,5 @@
 # EXP-003 · Jahodovo-vanilkový koláč
-**Stav:** verze 1.0 upečena a ochutnána · **Fotografie:** doplní laboratoř do `photos/`
+**Stav:** verze 1.0 upečena a ochutnána
 
 ## Receptura v1.0
 | Surovina | Množství |
@@ -17,9 +17,6 @@
 
 ## Výsledek v1.0
 Jahodová a vanilková chuť byly rozpoznatelné. Podíl tvarohu byl příliš vysoký, struktura slabá a propadala se, jahodová vrstva příliš tenká. Následující nápad: zvýšit jahody přibližně na **200 g**; nejde o již vyzkoušenou novou verzi.
-
-## Fotodokumentace
-Do `photos/` vlož autentické fotografie. Jejich vzhled se nesmí nahrazovat AI vizualizací.
 
 ## Fiktivní stanovisko Agenta 404
 > Jahodová vrstva nebyla tenká. Ostatní oddělení pouze používala nepřiměřeně vysoké měřicí přístroje.
