@@ -9,7 +9,7 @@ Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány 
 | EXP-001 | Proteinový čokoládovo-borůvkový | Pečeno v1–v4; v5 návrh bez výsledku | [Experiment](chocolate-blueberry/README.md) |
 | EXP-002 | Honey Lemon / Citronový | Pečeno nejméně do v4; v5 návrh | [Experiment](honey-lemon/README.md) |
 | EXP-003 | Jahodovo-vanilkový | v1 a v2 upečeny; v2 chuť 10/10, v3 plán | [Experiment](strawberry-vanilla/README.md) |
-| EXP-004 | Banánovo-arašídový | v1 a v2 pečeny; výsledek v2 neúplný | [Experiment](banana-peanut/README.md) |
+| EXP-004 | Banánovo-arašídový | v1 a v2 upečeny a ochutnány; v2 bez chuti mouky, v3 plán | [Experiment](banana-peanut/README.md) |
 | EXP-005 | Pomerančovo-mandarinkový krupicový | v1 a v2 upečeny, obě chuťově neúspěšné; další pokus plánován | [Experiment](orange-mandarin/README.md) |
 
 ## Dokumentační politika
