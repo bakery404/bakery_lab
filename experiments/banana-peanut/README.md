@@ -1,5 +1,5 @@
 # EXP-004 · Banánovo-arašídový koláč
-**Stav:** v1.0 a v2.0 upečeny; závěrečné hodnocení v2.0 není doloženo
+**Stav:** v1.0 a v2.0 upečeny a ochutnány. V2.0 odstranila výraznou chuť mouky, ale vyžaduje doladění banánové a vanilkové chuti. Stabilní verze zatím nevyhlášena.
 
 ## Skutečně připravená receptura v1.0
 - 1 větší banán
@@ -16,14 +16,50 @@
 
 **Po vychlazení:** méně lepivý než čokoládový koláč, ale chuť ovesné mouky stále dominovala. Banán byl rozpoznatelný, arašídová chuť nejistá (možná hlavně z polevy).
 
-## Pokus v2.0 (skutečně připraven, záznam neúplný)
-- 1 banán, několik koleček navrch
-- Ovesná mouka 3 PL, tvaroh 5 PL
-- Arašídové máslo 2 PL, 2 vejce
-- Olej 1 PL, vanilkové aroma ½ ČL, prášek do pečiva ½ ČL
-- **Bez medu a bez proteinu**
+## Skutečně připravená receptura v2.0
+| Surovina | Zaznamenané množství |
+| --- | ---: |
+| Tvaroh | 249 g |
+| Ovesná mouka | 30 g |
+| Banán do těsta | 101 g |
+| Banán na povrch | 24 g |
+| Arašídové máslo | 94 g |
+| Vejce | 2 ks (103 g) |
+| Olej | 1 PL |
+| Vanilkové aroma | ½ ČL |
+| Prášek do pečiva | ½ ČL |
 
-Těsto bylo řidší než v1.0. Po **31 min / 145 °C** střed zůstával pod 70 °C, zatímco okraje byly výrazně teplejší. Následovaly úpravy teploty; konečná naměřená teplota, chuť a výsledek nejsou zde spolehlivě doloženy. **Nehodnotit jako hotový úspěch.**
+**Bez medu a bez proteinu.** Celkem použito 125 g banánu. U mouky je uvedena opravená hodnota 30 g, nikoliv původně hlášených 53 g. Záznam gramáže má přednost před dřívějším orientačním rozpisem v lžících.
+
+### Změny oproti v1.0
+- Snížení množství ovesné mouky (původně 5 PL, nyní plánované 3 PL / zaznamenaných 30 g).
+- Zvýšení podílu tvarohu.
+- Část banánu ponechána v kolečkách na povrchu.
+
+### Pečení v2.0
+Těsto bylo řidší než v1.0.
+
+| Fáze | Nastavená teplota | Čas | Teplota středu |
+| --- | ---: | ---: | ---: |
+| Úvodní pečení | 145 °C | 31 min | pod 70 °C |
+| Dopečení | 130 °C | 5 min | nedoloženo |
+| Závěrečné dopečení | 120 °C | 3 min | cca 76 °C |
+| **Celkem** | | **39 min** | |
+
+### Výsledek v2.0
+Při ochutnávce po vychlazení v lednici pekař konstatoval:
+- **Pozitivní:** chuť ovesné mouky už nebyla znatelná.
+- **Nedostatek:** banánová chuť byla příliš slabá, podíl tvarohu působil příliš výrazně.
+- **Nedostatek:** vanilková chuť nebyla rozeznatelná.
+- Banánová kolečka na povrchu se při pečení vysušovala více než mandarinky v pozdějším experimentu EXP-005.
+
+Oproti v1.0 jde o pokrok, nikoli stabilní recepturu. Číselné hodnocení ani samostatné hodnocení arašídové chuti nejsou doloženy.
+
+## Plán v3.0 — dosud nevyzkoušeno
+- Posílit banánovou chuť zvýšením množství banánu spíše než okamžitým snížením tvarohu.
+- Doladit vanilku, která má zůstat pouze jemným doplňkem banánové a arašídové chuti.
+- Zachovat úspěšně potlačenou chuť ovesné mouky.
+- Přesné nové gramáže a pečicí režim budou stanoveny při příštím pokusu.
 
 ## Stanovisko Agenta 404
 > Rozdíl mezi teplotou středu a okrajů byl znám ještě před sestrojením teploměru. Příslušný spis je nezvěstný.
