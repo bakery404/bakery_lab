@@ -22,6 +22,15 @@ Agent 404 není oficiálně veden jako ředitel, zaměstnanec ani maskot. Přest
 6. **Nezabíjíme záhadu pointou.** Nápovědy, stopy a výskyty přibývají, ale konečné rozuzlení nepřichází.
 7. **Fotografický tučňák je vizuální motiv, nikoli biologický závěr.**
 
+### Ústřední postavení: Agent byl, je a bude
+**Agent 404 je středobodem firemního kultu osobnosti.** Nezáleží na tom, zda společnost představuje nový koláč, zveřejňuje výsledky testů, rozšiřuje vybavení, vyhlašuje výrobní incident nebo vydává zpravodaj: každá významná událost dostane svou lore interpretaci, v níž má Agent 404 hlavní slovo.
+
+Agent je/byl/bude. Jeho zdánlivé zásahy mohou předcházet samotné události a jeho vliv se může projevovat v minulosti, přítomnosti i budoucnosti. **Není však nutné, aby promluvil přímo**: jeho „hlavní slovo“ se může objevit jako údajné rozhodnutí, razítko, poznámka, předpověď, fotografie nebo interpretace tiskového oddělení. Skutečná identita, místo pobytu a mechanismus jeho znalostí zůstávají nevysvětlené.
+
+**Pravidlo pro nové události:** nejprve pravdivě zaznamenat skutečný experiment či novinku; potom vytvořit samostatné fiktivní firemní vyprávění, v němž Agent 404 sehrává ústřední, byť třeba nepřímo přítomnou roli. Jeho kult má být absurdně všudypřítomný, ale jeho záhada nedotčená.
+
+**Oficiální zásada:** „Agent 404 byl. Agent 404 je. Agent 404 bude.“
+
 ### Personální spis (neúplný)
 | Položka | Úřední záznam |
 | --- | --- |
