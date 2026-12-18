@@ -22,6 +22,15 @@ Agent 404 is not officially listed as a director, employee, or mascot. Neverthel
 6. **Never resolve the mystery as a punchline.** Hints, sightings, and clues accumulate; a final explanation does not.
 7. **The photographic penguin is a visual motif, not a biological finding.**
 
+### Central status: Agent was, is, and will be
+**Agent 404 is the central figure of the company's cult of personality.** Whether Bakery 404 unveils a new cake, publishes test results, acquires equipment, reports a production incident, or releases a newspaper issue, every significant event receives a lore interpretation in which Agent 404 has the final say.
+
+The Agent was/is/will be. His apparent interventions may precede the events themselves, and his influence may extend across past, present, and future. **He need not speak directly:** his “final say” may surface as an alleged decision, stamp, marginal note, prediction, photograph, or official press-office interpretation. His true identity, whereabouts, and source of knowledge remain unexplained.
+
+**Rule for new events:** first record the real experiment or news truthfully; then create a separate fictional corporate account with Agent 404 in a central, possibly indirect, role. The cult should be gloriously omnipresent without ever resolving the mystery.
+
+**Official principle:** “Agent 404 was. Agent 404 is. Agent 404 will be.”
+
 ### Personnel file (incomplete)
 | Field | Official record |
 | --- | --- |
