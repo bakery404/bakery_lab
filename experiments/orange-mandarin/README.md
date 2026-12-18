@@ -1,5 +1,5 @@
 # EXP-005 · Pomerančovo-mandarinkový krupicový koláč
-**Stav:** **KONCEPT / NEUPEČENO** (v dostupných záznamech není potvrzen žádný skutečný pokus) · **Fotografie:** po prvním experimentu
+**Stav:** **KONCEPT / NEUPEČENO** (v dostupných záznamech není potvrzen žádný skutečný pokus)
 
 ## Pracovní záměr
 - Pomerančově ochucené krupicové těsto.
@@ -16,7 +16,7 @@
 | Skutečný čas a teplota | Zatím žádné pečení |
 | Měření středu | Nedoloženo |
 | Chuť a konzistence | Nelze hodnotit |
-| Fotografie | Doplní výrobní oddělení |
+| Fotografie | — |
 
 ## Fiktivní stanovisko Agenta 404
 > Výsledek byl schválen. Experimentální oddělení upozorňuje, že koláč zatím neexistuje. Agent 404 považuje tuto námitku za administrativní.
