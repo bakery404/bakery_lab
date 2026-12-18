@@ -10,7 +10,18 @@ Nejstarší experimentální receptury Pekařství 404 vznikaly bez kuchyňské 
 
 Tento postup dnes archiv označuje jako **Éru lžiček a vizuálních odhadů**. Šlo o skutečnou součást raného experimentování, nikoli o později vymyšlenou výrobní technologii.
 
-Pozdější pořízení kuchyňské váhy a teploměru umožnilo přesnější měření. Původní záznamy však zůstávají zachovány v původních jednotkách; nepřevádíme je dodatečně na smyšlené gramy.
+## Technologická revoluce ve třech dějstvích
+
+1. **Nástup teploměru.** Výrobní oddělení začalo sledovat skutečnou teplotu středu koláčů namísto spoléhání pouze na vizuální posouzení a špejli. V kronice jde o počátek měřitelné tepelné kontroly.
+2. **Pořízení kuchyňské váhy.** Laboratoř získala možnost vážit suroviny v gramech a lépe porovnávat jednotlivé verze receptur.
+3. **Pořízení ručního odšťavňovače.** Výzkumné vybavení se rozšířilo i o mechanické získávání šťávy z citrusů. Technologická modernizace tak překročila oblast samotného měření.
+
+Přesná data těchto milníků nejsou v kronice určena. Původní receptury zůstávají v tehdy použitých jednotkách; jejich hodnoty nepřepisujeme na zpětně odhadnuté gramy.
+
+### Stanovisko Agenta 404 k modernizaci
+> „Teplotu jsem znal před zavedením teploměru. Hmotnost před pořízením váhy. Odšťavňovač jsem schválil ještě před vznikem prvního citrusového plodu.“
+
+Oddělení nákupu nepředložilo jediný doklad, který by toto stanovisko vyvracel.
 
 ## Stanovisko Agenta 404
 
