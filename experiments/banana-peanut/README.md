@@ -25,5 +25,5 @@
 
 Těsto bylo řidší než v1.0. Po **31 min / 145 °C** střed zůstával pod 70 °C, zatímco okraje byly výrazně teplejší. Následovaly úpravy teploty; konečná naměřená teplota, chuť a výsledek nejsou zde spolehlivě doloženy. **Nehodnotit jako hotový úspěch.**
 
-## Fiktivní stanovisko Agenta 404
+## Stanovisko Agenta 404
 > Rozdíl mezi teplotou středu a okrajů byl znám ještě před sestrojením teploměru. Příslušný spis je nezvěstný.
