@@ -2,7 +2,7 @@
 
 **Pekařství 404 · EXP index · CZ/EN-ready**
 
-Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány budoucích pokusů**. Recepty a výsledky nejsou domýšleny. Chybějící údaje zůstávají označené jako *nezjištěno / nedoloženo*. Poznámky Agenta 404 jsou fikce.
+Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány budoucích pokusů**. Recepty a výsledky nejsou domýšleny. Chybějící údaje zůstávají označené jako *nezjištěno / nedoloženo*. 
 
 | ID | Produktová řada | Poslední doložený stav | Záznam |
 | --- | --- | --- | --- |
