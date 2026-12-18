@@ -84,5 +84,5 @@ Koláč byl po zchlazení uložen do lednice. První chuťový test proběhl až
 - Pozdější návrh: nahradit čerstvé mandarinky konzervovanými, dobře okapanými měsíčky a porovnat výsledek. Jde o možnou alternativu k původnímu plánu v3.0, nikoliv o hotový recept.
 - Nápad zaplnit mezery mezi měsíčky další vrstvou ovoce byl diskutován ještě před odhalením hořkosti. Zatím odložen.
 
-## Fiktivní stanovisko Agenta 404
+## Stanovisko Agenta 404
 > Tvar koláče odpovídá očekávání. Mandarinkové oddělení je dočasně uzavřeno. Vyšetřování hořkosti pokračuje.
