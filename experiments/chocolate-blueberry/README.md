@@ -22,5 +22,5 @@ Proteinový koláč s borůvkami, kakaem a piškotovým základem. Používá AM
 - Bez medu, oleje, mouky a arašídového másla
 - Návrh tepelného postupu: začít na 145 °C, kontrola přibližně po 25 minutách; skutečný výsledek **nedoložen**
 
-## Fiktivní stanovisko Agenta 404
+## Stanovisko Agenta 404
 > Konzistence nebyla nestabilní. Jen se odmítla přizpůsobit zastaralé definici koláče. Další výzkum byl schválen před první várkou.
