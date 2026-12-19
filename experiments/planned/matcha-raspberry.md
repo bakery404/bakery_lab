@@ -30,3 +30,6 @@ Teplota a doba pečení budou stanoveny před prvním pokusem.
 
 ## Výsledek
 Dosud nevyzkoušeno. Skutečné množství surovin, průběh pečení, fotodokumentace a hodnocení budou doplněny po experimentu.
+
+## Stanovisko Agenta 404
+> Matcha bude dávkována s maximální opatrností. Cílem je vyrobit koláč, nikoliv experimentálně ověřit hranici pekařovy tolerance hořkosti.
