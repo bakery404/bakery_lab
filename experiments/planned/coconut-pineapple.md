@@ -1,11 +1,19 @@
-# EXP-006 · Kokosovo-ananasový koláč / Coconut Pineapple
+# EXP-006 · Kokosovo-ananasový koláč / Coconut & Pineapple
 
-**Stav:** plán v1.0 — dosud nepečeno, bez hodnocení.
+**Stav:** Planned
+
+**První plánovaná verze:** 1.0
+
+**Shrnutí:** Plán v1.0 — dosud nepečeno, bez hodnocení.
 
 ## Cíl experimentu
+
 Vytvořit koláč s výraznou kokosovou a ananasovou chutí a soudržným, vláčným těstem. Ověřit, jak kokos a šťavnatý ananas ovlivní konzistenci.
 
-## Předběžná receptura v1.0
+## Předběžný koncept
+
+### Náměty k surovinám (neuzavřeno)
+
 | Surovina | Návrh |
 | --- | --- |
 | Kokos | Částečná náhrada mouky |
@@ -16,7 +24,8 @@ Vytvořit koláč s výraznou kokosovou a ananasovou chutí a soudržným, vlá�
 
 Přesné gramáže, ostatní suroviny a poměry zatím nebyly stanoveny.
 
-## Navrhovaný postup
+### Navrhovaný postup
+
 - Ananas nechat okapat a šťávu ponechat zvlášť, aby bylo možné regulovat množství tekutiny.
 - Část mouky nahradit kokosem a připravit těsto se zvoleným základem.
 - Zakomponovat kousky ananasu do těsta a zvážit jejich použití také na povrchu.
@@ -24,12 +33,15 @@ Přesné gramáže, ostatní suroviny a poměry zatím nebyly stanoveny.
 Teplota a doba pečení budou stanoveny před prvním pokusem.
 
 ## Co ověřit při v1.0
+
 - Zda jsou kokos a ananas rozpoznatelné v chuti.
 - Zda ananas nepřidává příliš mnoho tekutiny a těsto drží tvar.
 - Jak se částečná náhrada mouky kokosem projeví ve struktuře.
 
-## Výsledek
+## Stav přípravy
+
 Dosud nevyzkoušeno. Skutečné množství surovin, průběh pečení, fotodokumentace a hodnocení budou doplněny po experimentu.
 
 ## Stanovisko Agenta 404
+
 > Tropická expedice schválena. Ananasovou šťávu je nutné držet pod kontrolou. Laboratoř již má zkušenosti s neplánovanými záplavami.
