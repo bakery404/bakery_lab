@@ -11,9 +11,10 @@ Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány 
 | EXP-003 | Jahodovo-vanilkový | v1 a v2 upečeny; v2 chuť 10/10, v3 plán | [Experiment](strawberry-vanilla/README.md) |
 | EXP-004 | Banánovo-arašídový | v1 a v2 upečeny a ochutnány; v2 bez chuti mouky, v3 plán | [Experiment](banana-peanut/README.md) |
 | EXP-005 | Pomerančovo-mandarinkový krupicový | v1 a v2 upečeny, obě chuťově neúspěšné; další pokus plánován | [Experiment](orange-mandarin/README.md) |
-| EXP-006 | Kokosovo-ananasový / Coconut Pineapple | v1.0 plánována; dosud nepečeno | [Experiment](coconut-pineapple/README.md) |
-| EXP-007 | Matcha-malinový / Matcha Raspberry | v1.0 plánována; dosud nepečeno | [Experiment](matcha-raspberry/README.md) |
+| EXP-006 | Kokosovo-ananasový / Coconut Pineapple | v1.0 plánována; dosud nepečeno | [Experiment](planned/coconut-pineapple.md) |
+| EXP-007 | Matcha-malinový / Matcha Raspberry | v1.0 plánována; dosud nepečeno | [Experiment](planned/matcha-raspberry.md) |
 
 ## Dokumentační politika
+- **Plánované experimenty:** nové nápady evidovat v `planned/` jako samostatné soubory Markdown. Po prvním pečení přesunout záznam do vlastní složky experimentu, zachovat jeho ID a aktualizovat index.
 - **Verze:** historické pokusy nepřepisovat novějšími návrhy; plán není výsledek.
 - **Jazyky:** české laboratorní zápisy jsou zdrojovou evidencí; anglické vydání lze přidat bez změny faktů.
