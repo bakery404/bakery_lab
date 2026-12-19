@@ -30,3 +30,6 @@ Teplota a doba pečení budou stanoveny před prvním pokusem.
 
 ## Výsledek
 Dosud nevyzkoušeno. Skutečné množství surovin, průběh pečení, fotodokumentace a hodnocení budou doplněny po experimentu.
+
+## Stanovisko Agenta 404
+> Tropická expedice schválena. Ananasovou šťávu je nutné držet pod kontrolou. Laboratoř již má zkušenosti s neplánovanými záplavami.
