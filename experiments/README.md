@@ -6,7 +6,7 @@ Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány 
 
 | ID | Produktová řada | Poslední doložený stav | Záznam |
 | --- | --- | --- | --- |
-| EXP-001 | Proteinový čokoládovo-borůvkový / Chocolate & Blueberry | Pečeno v1–v4; v5 návrh bez výsledku | [Experiment](chocolate-blueberry/README.md) |
+| EXP-001 | Proteinový čokoládovo-borůvkový / Chocolate & Blueberry | v5.0 upečena a ochutnána; lepivost odstraněna, kakao slabé; v6 předběžný záměr | [Experiment](chocolate-blueberry/README.md) |
 | EXP-002 | Citronový / Honey Lemon | Pečeno nejméně do v4; v5 návrh | [Experiment](honey-lemon/README.md) |
 | EXP-003 | Jahodovo-vanilkový / Vanilla & Strawberry | v1 a v2 upečeny; v2 chuť 10/10, v3 plán | [Experiment](strawberry-vanilla/README.md) |
 | EXP-004 | Banánovo-arašídový / Peanut & Banana | v1 a v2 upečeny a ochutnány; v2 bez chuti mouky, v3 plán | [Experiment](banana-peanut/README.md) |

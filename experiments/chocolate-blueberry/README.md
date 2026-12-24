@@ -2,11 +2,11 @@
 
 **Stav:** Experimental
 
-**Poslední testovaná verze:** 4.0
+**Poslední testovaná verze:** 5.0
 
-**Další plánovaná verze:** 5.0
+**Další plánovaná verze:** 6.0 (předběžný záměr)
 
-**Shrnutí:** Opakovaně pečeno, další vývoj
+**Shrnutí:** v5.0 upečena a ochutnána; borůvky rozpoznatelné, kakao slabé, lepivost na patře odstraněna. Další vývoj.
 
 ## Charakteristika
 
@@ -80,11 +80,13 @@ Chuť dobrá, lepilo se na patro.
 
 Zlepšení, ale konzistence stále hutná; výrazná moučná chuť a slabší borůvky.
 
-## Plán další verze — v5.0 (dosud nevyzkoušeno)
+### Verze 5.0 — původní plán a skutečný pokus
+
+#### Původní návrh před pečením
 
 **Návrh, nikoli potvrzený výsledek pečení.** Při plánování byl místo nedostupného skyru navržen tvaroh. Zamýšleno bez medu a oleje (nebyly ani součástí historických čokoládových koláčů), bez arašídového másla, s výraznějšími borůvkami a holandským kakaem.
 
-### Předběžná receptura
+##### Předběžná receptura
 
 | Surovina | Množství |
 | --- | ---: |
@@ -100,9 +102,64 @@ Zlepšení, ale konzistence stále hutná; výrazná moučná chuť a slabší b
 
 Bez medu, oleje, mouky a arašídového másla.
 
-### Navrhovaná příprava a pečení
+##### Navrhovaná příprava a pečení
 
-Začít na 145 °C, kontrola přibližně po 25 minutách; skutečný výsledek **nedoložen**.
+Začít na 145 °C, kontrola přibližně po 25 minutách; v této fázi plánování nebyl výsledek ještě znám.
+
+#### Skutečný pokus — 19. 12. 2026
+
+Oproti původnímu návrhu byl nakonec použit přírodní high-protein skyr místo tvarohu.
+
+| Surovina | Množství |
+| --- | ---: |
+| Přírodní high-protein skyr | 202 g |
+| Vejce | 2 ks |
+| AMIX Blueberry Yogurt WHEY | 2 odměrky (31 g) |
+| Holandské kakao | 2 ČL (9 g) |
+| Prášek do pečiva | ½ ČL |
+| Nalámané piškoty v těstě | cca 20 g |
+| Celé piškoty na dně | jedna vrstva |
+| Borůvky v těstě | 69 g naváženo, dalších 6 g ohlášeno k doplnění (cílových 75 g; přidání zvlášť nepotvrzeno) |
+| Borůvky navrch | 50 g |
+
+Bez přidaného medu, oleje, volné mouky a arašídového másla.
+
+#### Příprava a pečení
+
+Siguro AF-R550, skleněná forma 20 × 15 cm.
+
+| Fáze | Teplota fritézy | Čas od zahájení | Teplota středu |
+| --- | ---: | ---: | ---: |
+| První kontrola | 145 °C | 25 min | 51 °C |
+| Druhá kontrola | 145 °C | 35 min | 71,3 °C |
+| Konečná kontrola | přesné nastavení nepotvrzeno | 40 min | více než 75 °C |
+
+Celková doba **40 minut** potvrzena dodatečnou fotodokumentací. Pro poslední fázi bylo navrženo 130 °C, skutečné nastavení nebylo zvlášť potvrzeno.
+
+#### Výsledek
+
+- Borůvky jsou chuťově rozpoznatelné.
+- Kakao je znát, ale málo výrazně.
+- Lepivost na patře se neprojevila.
+- Koláč drží tvar; v řezu jsou patrné borůvky a piškotový základ.
+- Stav zůstává Experimental.
+
+#### Fotodokumentace
+
+| Fáze | Fotografie |
+| --- | --- |
+| Před pečením | [Příprava](photos/v5.0/preparation.webp) |
+| Po 25 min při 145 °C | [Průběžná kontrola](photos/v5.0/after-25min-145c.webp) |
+| Po celkových 40 min | [Po upečení](photos/v5.0/after-40min.webp) |
+| Celý koláč na talíři | [Celý koláč](photos/v5.0/whole-cake.webp) |
+| Hotový koláč v řezu | [Produktová fotografie](photos/v5.0/product.webp) |
+| Dřívější záznam upečeného koláče | [Archivní snímek](photos/v5.0/baked.webp) |
+
+![EXP-001 v5.0 — Chocolate & Blueberry](photos/v5.0/product.webp)
+
+## Plán další verze — v6.0 (dosud nevyzkoušeno)
+
+Předběžně zvýšit kakao z 9 g na 12 g a piškoty v těstě rozdrtit jemněji. Ostatní části receptury pokud možno zachovat, aby bylo možné vyhodnotit účinek změn. Návrh dosud netestován.
 
 ## Stanovisko Agenta 404
 
