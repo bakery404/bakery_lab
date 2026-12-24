@@ -13,6 +13,7 @@ Tento adresář obsahuje **skutečné záznamy pečení** a oddělené **plány 
 | EXP-005 | Pomerančovo-mandarinkový krupicový / Orange & Mandarin | v1 a v2 upečeny, obě chuťově neúspěšné; další pokus plánován | [Experiment](orange-mandarin/README.md) |
 | EXP-006 | Kokosovo-ananasový / Coconut & Pineapple | v1.0 plánována; dosud nepečeno | [Experiment](planned/coconut-pineapple.md) |
 | EXP-007 | Matcha-malinový / Matcha & Raspberry | v1.0 plánována; dosud nepečeno | [Experiment](planned/matcha-raspberry.md) |
+| EXP-008 | Jablečno-hruškový / Apple & Pear | v1.0 upečena; chuťové testy čekají, v2 předběžný záměr | [Experiment](apple-pear/README.md) |
 
 ## Dokumentační politika
 - **Struktura zahájených experimentů:** dvojjazyčný název, stav, poslední testovaná a další plánovaná verze, charakteristika, chronologická vývojová historie, plán další verze a stanovisko Agenta 404. V jednotlivých verzích oddělit recepturu, změny, pečení a výsledek podle dostupných údajů.
