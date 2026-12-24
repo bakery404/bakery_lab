@@ -44,9 +44,9 @@ Plánované rozdělení ovoce: 100 g jablek a 25 g hrušky do těsta, 50 g jable
 | --- | ---: | ---: | ---: |
 | První kontrola | 145 °C | 25 min | 53,3 °C |
 | Druhá kontrola | 145 °C | 35 min | cca 67,3 °C |
-| Konečná kontrola po dopékání | přesně nepotvrzena | přesně nepotvrzen | více než 75 °C |
+| Konečná kontrola po dopékání | 135 °C | 40 min | více než 75 °C |
 
-Při konečné kontrole nezůstalo těsto na špejli a střed se viditelně nehýbal. Celkový čas ani nastavení poslední fáze nebyly přesně potvrzeny.
+Při konečné kontrole nezůstalo těsto na špejli a střed se viditelně nehýbal. Celková doba pečení: **40 minut** (35 min při 145 °C + 5 min při 135 °C).
 
 #### Výsledek
 
@@ -56,6 +56,17 @@ Při konečné kontrole nezůstalo těsto na špejli a střed se viditelně neh�
 - Pekař již při vizuální kontrole navrhl upravit poměr tvarohu.
 - Chuť, intenzita kyselosti a výsledná konzistence při konzumaci: **dosud nehodnoceno**.
 - Verze není označena jako Stable.
+
+#### Fotodokumentace
+
+| Fáze | Fotografie |
+| --- | --- |
+| Před pečením | [Příprava](photos/v1.0/preparation.webp) |
+| Po 35 min při 145 °C | [Průběžná kontrola](photos/v1.0/after-35min-145c.webp) |
+| Po závěrečných 5 min při 135 °C (celkem 40 min) | [Upečený koláč](photos/v1.0/baked.webp) |
+| Hotový koláč | [Produktová fotografie](photos/v1.0/product.webp) |
+
+![EXP-008 v1.0 — hotový jablečno-hruškový koláč](photos/v1.0/product.webp)
 
 ## Plán další verze — v2.0 (dosud nevyzkoušeno)
 
